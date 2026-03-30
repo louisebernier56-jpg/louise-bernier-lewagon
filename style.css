@@ -1,0 +1,113 @@
+body {
+  background-color: #fff7fb;
+  color: rgb(254, 129, 212);
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+.card-white {
+  margin: 30px 0;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.text-center {
+  text-align: center;
+}
+
+h1 {
+  color: rgb(251, 195, 193);
+  font-size: 28px;
+}
+
+h2 {
+  color: rgb(255, 234, 187);
+}
+
+p {
+  color: rgb(254, 129, 212);
+}
+
+.img-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+a {
+  color: rgb(254, 129, 212);
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(251, 195, 193);
+}
+
+.btn-pink {
+  background-color: rgb(254, 129, 212);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.btn-pink:hover {
+  background-color: rgb(251, 195, 193);
+  color: white;
+}
+
+
+.intro p {
+  margin-bottom: 20px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+
+.list-inline > li {
+  display: inline;
+  padding: 0px 20px;
+}
+
+
+@media (max-width: 720px) {
+  .container {
+    width: 400px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+
+  .card-white {
+    padding: 20px;
+  }
+
+  .img-circle {
+    width: 120px;
+    height: 120px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+
+  .list-inline > li {
+    display: block;
+    margin: 10px 0;
+  }
+}
